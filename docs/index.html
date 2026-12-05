@@ -1,0 +1,62 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self';">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="referrer" content="strict-origin-when-cross-origin">
+	<meta name="author" content="dxtr_dev / ebraind">
+	<meta name="description" content="نموذج أولي لموقع إخباري عربي بمحتوى تجريبي.">
+	<title>وهران إنفو — أخبار (نسخة تجريبية)</title>
+	<link rel="icon" href="assets/img/news-1.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="assets/css/style.css">
+	<script src="assets/js/app.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+	<div class="wrap">
+		<div class="brand">
+			<a href="index.html">وهران إنفو</a>
+			<span class="badge badge--demo">بيانات تجريبية</span>
+		</div>
+		<nav class="nav" aria-label="التنقل الرئيسي">
+			<a href="index.html" aria-current="page">الرئيسية</a>
+			<a href="contact.html">أرسل خبراً</a>
+		</nav>
+	</div>
+</header>
+<main class="wrap">
+	<h1 class="sr-only">آخر الأخبار</h1>
+	<noscript><p class="notice is-error">يرجى تفعيل JavaScript لعرض الأخبار.</p></noscript>
+
+	<section class="hero" data-hero hidden aria-roledescription="carousel" aria-label="أبرز الأخبار">
+		<div data-hero-track></div>
+		<button type="button" class="hero__btn hero__btn--prev" data-hero-prev aria-label="السابق"></button>
+		<button type="button" class="hero__btn hero__btn--next" data-hero-next aria-label="التالي"></button>
+		<div class="hero__dots" data-hero-dots></div>
+	</section>
+
+	<form class="search" role="search" data-search method="post">
+		<label class="sr-only" for="q">ابحث في الأخبار</label>
+		<input id="q" name="q" type="search" placeholder="ابحث في الأخبار…" maxlength="100" autocomplete="off">
+		<button class="btn" type="submit">بحث</button>
+	</form>
+
+	<div class="tabs" role="group" aria-label="تصفية حسب التاريخ">
+		<button type="button" data-period="all" aria-pressed="true">الكل</button>
+		<button type="button" data-period="today" aria-pressed="false">اليوم</button>
+		<button type="button" data-period="week" aria-pressed="false">هذا الأسبوع</button>
+		<button type="button" data-period="month" aria-pressed="false">هذا الشهر</button>
+	</div>
+
+	<p class="status" data-status role="status">جار تحميل الأخبار…</p>
+	<div class="grid" data-news></div>
+</main>
+<footer class="site-footer">
+	<div class="wrap">
+		موقع تجريبي: كل الأخبار المعروضة خيالية. تطوير
+		<a href="https://freelance.ebraind.com/portfolio/benfettouma-wail-abderrahmane/" target="_blank" rel="noopener noreferrer"><bdi>dxtr_dev / ebraind</bdi></a>
+	</div>
+</footer>
+</body>
+</html>

@@ -23,3 +23,21 @@ Tips are saved as **pending** under **News Tips** (editors and admins only). Att
   ```
 
 - Set PHP `upload_max_filesize` and `post_max_size` to at least `10M`.
+
+## Static demo (GitHub Pages)
+
+`docs/` is a standalone Arabic RTL version of the news site (HTML, CSS, vanilla JS, no dependencies). All articles in `docs/data/news.json` are fictional sample content.
+
+- Deploy: **Settings → Pages → Deploy from a branch → `main` / `/docs`**. Free GitHub Pages requires a public repository. Site URL: `https://ebrandingdz-commits.github.io/Oran-Info-website/`.
+- Preview locally (opening the file directly will not load the data): `php -S 127.0.0.1:8000 -t docs`
+- Dates: each article uses `daysAgo`, so the Today / This Week / This Month filters never go stale.
+
+### Tip form and `FORM_ENDPOINT`
+
+`FORM_ENDPOINT` in `docs/assets/js/app.js` is empty by default: the form validates input, then sends and stores nothing. To receive tips:
+
+1. Set it to the `https://` URL of a form service or your own API that accepts `multipart/form-data` with CORS. Fields: `name`, `contact`, `headline`, `summary`, `media_url`, `file`.
+2. Add that origin to `connect-src` in the Content-Security-Policy `<meta>` of `docs/contact.html`.
+3. Validate everything again on the receiving side: file type by content, size, text length, rate limiting and spam filtering. Browser checks and the honeypot can be bypassed.
+
+`app.js` is public. Never put API keys or tokens in it.
