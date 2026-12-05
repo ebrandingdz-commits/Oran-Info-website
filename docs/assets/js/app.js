@@ -100,10 +100,10 @@
 		}
 	}
 
-	function image(src, eager) {
+	function image(src) {
 		var img = el('img');
 		img.alt = '';
-		img.loading = eager ? 'eager' : 'lazy';
+		img.loading = 'eager';
 		img.width = 800;
 		img.height = 450;
 		var url = safeImageUrl(src);
@@ -202,7 +202,7 @@
 				var meta = el('div', 'meta');
 				meta.append(el('span', 'badge', text.category), dateElement(item.daysAgo));
 				body.append(meta, el('h2', '', text.title), el('p', '', text.summary));
-				slide.append(image(item.image, i === 0), body);
+				slide.append(image(item.image), body);
 				return slide;
 			});
 			dots = slides.map(function (slide, i) {
@@ -237,7 +237,7 @@
 		body.append(el('span', 'badge badge--outline', text.category), el('h3', '', text.title), el('p', '', text.summary));
 
 		var media = el('div', 'post__media');
-		media.append(image(item.image, false));
+		media.append(image(item.image));
 		if (item.type === 'video') {
 			var play = el('span', 'play');
 			play.setAttribute('aria-hidden', 'true');
@@ -251,7 +251,7 @@
 		var row = el('li', 'item');
 		var box = el('div');
 		box.append(el('h3', '', item[lang].title), el('span', 'badge', t(item.daysAgo <= PERIODS.week[1] ? 'week' : 'month')));
-		row.append(image(item.image, false), box);
+		row.append(image(item.image), box);
 		return row;
 	}
 
