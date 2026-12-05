@@ -1,35 +1,38 @@
 <!doctype html>
-<html dir="rtl" lang="ar">
+<html lang="fr" dir="ltr">
 <head>
 	<meta charset="utf-8">
 	<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self';">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="referrer" content="strict-origin-when-cross-origin">
+	<meta name="robots" content="noindex">
 	<meta name="author" content="dxtr_dev / ebraind">
-	<meta name="description" content="أرسل خبرا أو تواصل مع فريق التحرير.">
-	<title>أرسل خبراً — وهران إنفو</title>
-	<link rel="icon" href="assets/img/news-1.svg" type="image/svg+xml">
+	<meta name="theme-color" content="#0B0B0D">
+	<meta name="description" content="Proposez une information à la rédaction d'Oran Info." data-i18n-content="contactDesc">
+	<title data-i18n="contactTitle">Proposer une info — Oran Info</title>
+	<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 	<link rel="stylesheet" href="assets/css/style.css">
+	<script src="assets/js/lang.js"></script>
 	<script src="assets/js/app.js" defer></script>
 </head>
 <body>
 <header class="site-header">
-	<div class="wrap">
-		<div class="brand">
-			<a href="index.html">وهران إنفو</a>
-			<span class="badge badge--demo">بيانات تجريبية</span>
-		</div>
-		<nav class="nav" aria-label="التنقل الرئيسي">
-			<a href="index.html">الرئيسية</a>
-			<a href="contact.html" aria-current="page">أرسل خبراً</a>
-		</nav>
+	<a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span><span data-i18n="brand">Oran Info</span></a>
+	<nav class="nav" aria-label="Navigation principale" data-i18n-aria="mainNav">
+		<a href="index.html" data-i18n="navHome">Accueil</a>
+		<a href="contact.html" data-i18n="navTip" aria-current="page">Proposer une info</a>
+	</nav>
+	<div class="lang" role="group" aria-label="Langue" data-i18n-aria="langGroup">
+		<button type="button" lang="fr" data-lang="fr" aria-pressed="true">FR</button>
+		<span aria-hidden="true">|</span>
+		<button type="button" lang="ar" data-lang="ar" aria-pressed="false">AR</button>
 	</div>
 </header>
-<main class="wrap">
+<main>
 	<div class="form-box">
-		<h1>أرسل خبراً</h1>
-		<p>شاركنا خبراً أو تواصل معنا. الحقول المعلمة بـ * مطلوبة.</p>
-		<noscript><p class="notice is-error">يرجى تفعيل JavaScript لاستعمال النموذج.</p></noscript>
+		<h1 data-i18n="tipHeading">Proposer une info</h1>
+		<p data-i18n="tipIntro">Partagez une information avec la rédaction. Les champs marqués * sont obligatoires.</p>
+		<noscript><p class="notice is-error">Veuillez activer JavaScript pour utiliser le formulaire.</p></noscript>
 		<p class="notice" data-notice role="status" hidden></p>
 
 		<form data-tip-form method="post" novalidate>
@@ -37,39 +40,37 @@
 				<label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
 			</div>
 			<div class="field">
-				<label for="name">الاسم</label>
+				<label for="name" data-i18n="fName">Nom</label>
 				<input id="name" name="name" type="text" maxlength="100" autocomplete="name">
 			</div>
 			<div class="field">
-				<label for="contact">البريد الإلكتروني أو الهاتف</label>
+				<label for="contact" data-i18n="fContact">E-mail ou téléphone</label>
 				<input id="contact" name="contact" type="text" maxlength="150">
 			</div>
 			<div class="field">
-				<label for="headline">عنوان الخبر *</label>
+				<label for="headline" data-i18n="fHeadline">Titre *</label>
 				<input id="headline" name="headline" type="text" maxlength="200" required>
 			</div>
 			<div class="field">
-				<label for="summary">الملخص *</label>
-				<textarea id="summary" name="summary" rows="6" maxlength="5000" required></textarea>
+				<label for="summary" data-i18n="fSummary">Résumé *</label>
+				<textarea id="summary" name="summary" rows="7" maxlength="5000" required></textarea>
 			</div>
 			<div class="field">
-				<label for="media_url">رابط وسائط خارجي (اختياري)</label>
+				<label for="media_url" data-i18n="fUrl">Lien vers un média (facultatif)</label>
 				<input id="media_url" name="media_url" type="url" maxlength="500" placeholder="https://" dir="ltr">
 			</div>
 			<div class="field">
-				<label for="file">صورة أو فيديو أو ملف (اختياري)</label>
+				<label for="file" data-i18n="fFile">Photo, vidéo ou document (facultatif)</label>
 				<input id="file" name="file" type="file" accept=".jpg,.jpeg,.png,.webp,.pdf,.mp4,.webm">
-				<small>JPG, PNG, WEBP, PDF, MP4, WEBM — بحد أقصى 10 ميغابايت.</small>
+				<small data-i18n="fFileHelp">JPG, PNG, WEBP, PDF, MP4, WEBM — 10 Mo maximum.</small>
 			</div>
-			<button class="btn" type="submit" disabled>إرسال</button>
+			<button class="btn" type="submit" disabled data-i18n="send">Envoyer</button>
 		</form>
 	</div>
 </main>
 <footer class="site-footer">
-	<div class="wrap">
-		موقع تجريبي: كل الأخبار المعروضة خيالية. تطوير
-		<a href="https://freelance.ebraind.com/portfolio/benfettouma-wail-abderrahmane/" target="_blank" rel="noopener noreferrer"><bdi>dxtr_dev / ebraind</bdi></a>
-	</div>
+	<span>&copy; <span data-year></span> <span data-i18n="brand">Oran Info</span></span>
+	<span><span data-i18n="credit">Réalisation</span> <a href="https://freelance.ebraind.com/portfolio/benfettouma-wail-abderrahmane/" target="_blank" rel="noopener noreferrer"><bdi>dxtr_dev / ebraind</bdi></a></span>
 </footer>
 </body>
 </html>

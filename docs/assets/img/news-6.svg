@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f7d5f"/><stop offset="1" stop-color="#163a2c"/></linearGradient></defs>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141418"/><stop offset="1" stop-color="#B91C1C"/></linearGradient></defs>
 <rect width="800" height="450" fill="url(#g)"/>
-<circle cx="490" cy="180" r="75" fill="#fff" opacity=".18"/>
-<path d="M0 280 Q200 270 400 320 T800 330 V450 H0Z" fill="#fff" opacity=".12"/>
-<path d="M0 390 Q220 380 450 390 T800 370 V450 H0Z" fill="#000" opacity=".18"/>
+<g fill="#FFFFFF" opacity=".22"><rect x="470" y="120" width="52" height="330"/><rect x="540" y="70" width="52" height="380"/><rect x="610" y="170" width="52" height="280"/><rect x="680" y="110" width="52" height="340"/></g>
+<rect x="0" y="400" width="800" height="70" fill="#0B0B0D" opacity=".4"/>
+<rect x="40" y="40" width="70" height="10" fill="#FFFFFF"/>
 </svg>

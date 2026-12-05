@@ -1,62 +1,70 @@
 <!doctype html>
-<html dir="rtl" lang="ar">
+<html lang="fr" dir="ltr">
 <head>
 	<meta charset="utf-8">
 	<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self';">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<meta name="referrer" content="strict-origin-when-cross-origin">
+	<meta name="robots" content="noindex">
 	<meta name="author" content="dxtr_dev / ebraind">
-	<meta name="description" content="نموذج أولي لموقع إخباري عربي بمحتوى تجريبي.">
-	<title>وهران إنفو — أخبار (نسخة تجريبية)</title>
-	<link rel="icon" href="assets/img/news-1.svg" type="image/svg+xml">
+	<meta name="theme-color" content="#0B0B0D">
+	<meta name="description" content="Oran Info : l'actualité d'Oran et d'Algérie." data-i18n-content="homeDesc">
+	<title data-i18n="homeTitle">Oran Info — L'actualité d'Oran</title>
+	<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 	<link rel="stylesheet" href="assets/css/style.css">
+	<script src="assets/js/lang.js"></script>
 	<script src="assets/js/app.js" defer></script>
 </head>
 <body>
 <header class="site-header">
-	<div class="wrap">
-		<div class="brand">
-			<a href="index.html">وهران إنفو</a>
-			<span class="badge badge--demo">بيانات تجريبية</span>
-		</div>
-		<nav class="nav" aria-label="التنقل الرئيسي">
-			<a href="index.html" aria-current="page">الرئيسية</a>
-			<a href="contact.html">أرسل خبراً</a>
-		</nav>
+	<a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span><span data-i18n="brand">Oran Info</span></a>
+	<nav class="nav" aria-label="Navigation principale" data-i18n-aria="mainNav">
+		<a href="index.html" data-i18n="navHome" aria-current="page">Accueil</a>
+		<a href="contact.html" data-i18n="navTip">Proposer une info</a>
+	</nav>
+	<div class="lang" role="group" aria-label="Langue" data-i18n-aria="langGroup">
+		<button type="button" lang="fr" data-lang="fr" aria-pressed="true">FR</button>
+		<span aria-hidden="true">|</span>
+		<button type="button" lang="ar" data-lang="ar" aria-pressed="false">AR</button>
 	</div>
 </header>
-<main class="wrap">
-	<h1 class="sr-only">آخر الأخبار</h1>
-	<noscript><p class="notice is-error">يرجى تفعيل JavaScript لعرض الأخبار.</p></noscript>
+<main>
+	<h1 class="sr-only" data-i18n="homeH1">L'actualité d'Oran</h1>
+	<noscript><p class="notice is-error">Veuillez activer JavaScript pour afficher les actualités.</p></noscript>
 
-	<section class="hero" data-hero hidden aria-roledescription="carousel" aria-label="أبرز الأخبار">
+	<section class="hero" data-hero hidden aria-roledescription="carousel" aria-label="À la une" data-i18n-aria="heroLabel">
 		<div data-hero-track></div>
-		<button type="button" class="hero__btn hero__btn--prev" data-hero-prev aria-label="السابق"></button>
-		<button type="button" class="hero__btn hero__btn--next" data-hero-next aria-label="التالي"></button>
+		<button type="button" class="hero__btn hero__btn--prev" data-hero-prev aria-label="Précédent" data-i18n-aria="prev"></button>
+		<button type="button" class="hero__btn hero__btn--next" data-hero-next aria-label="Suivant" data-i18n-aria="next"></button>
 		<div class="hero__dots" data-hero-dots></div>
 	</section>
 
 	<form class="search" role="search" data-search method="post">
-		<label class="sr-only" for="q">ابحث في الأخبار</label>
-		<input id="q" name="q" type="search" placeholder="ابحث في الأخبار…" maxlength="100" autocomplete="off">
-		<button class="btn" type="submit">بحث</button>
+		<label class="sr-only" for="q" data-i18n="searchLabel">Rechercher une actualité</label>
+		<input id="q" name="q" type="search" maxlength="100" autocomplete="off" placeholder="Rechercher une actualité…" data-i18n-placeholder="searchPlaceholder">
+		<button class="btn" type="submit" data-i18n="searchButton">Rechercher</button>
 	</form>
+	<p class="status" data-status role="status" data-i18n="loading">Chargement…</p>
 
-	<div class="tabs" role="group" aria-label="تصفية حسب التاريخ">
-		<button type="button" data-period="all" aria-pressed="true">الكل</button>
-		<button type="button" data-period="today" aria-pressed="false">اليوم</button>
-		<button type="button" data-period="week" aria-pressed="false">هذا الأسبوع</button>
-		<button type="button" data-period="month" aria-pressed="false">هذا الشهر</button>
+	<div class="split">
+		<section class="feed" aria-labelledby="feed-title">
+			<h2 class="section-title" id="feed-title" data-i18n="today">Aujourd'hui</h2>
+			<div class="feed__list" data-feed></div>
+		</section>
+		<aside class="side" aria-labelledby="side-title">
+			<h2 class="section-title" id="side-title" data-i18n="sideTitle">Semaine &amp; mois</h2>
+			<div class="pills" role="group" aria-label="Période" data-i18n-aria="periodGroup">
+				<button type="button" data-period="all" aria-pressed="true" data-i18n="all">Tout</button>
+				<button type="button" data-period="week" aria-pressed="false" data-i18n="week">Semaine</button>
+				<button type="button" data-period="month" aria-pressed="false" data-i18n="month">Mois</button>
+			</div>
+			<ul class="side__list" data-side></ul>
+		</aside>
 	</div>
-
-	<p class="status" data-status role="status">جار تحميل الأخبار…</p>
-	<div class="grid" data-news></div>
 </main>
 <footer class="site-footer">
-	<div class="wrap">
-		موقع تجريبي: كل الأخبار المعروضة خيالية. تطوير
-		<a href="https://freelance.ebraind.com/portfolio/benfettouma-wail-abderrahmane/" target="_blank" rel="noopener noreferrer"><bdi>dxtr_dev / ebraind</bdi></a>
-	</div>
+	<span>&copy; <span data-year></span> <span data-i18n="brand">Oran Info</span></span>
+	<span><span data-i18n="credit">Réalisation</span> <a href="https://freelance.ebraind.com/portfolio/benfettouma-wail-abderrahmane/" target="_blank" rel="noopener noreferrer"><bdi>dxtr_dev / ebraind</bdi></a></span>
 </footer>
 </body>
 </html>
