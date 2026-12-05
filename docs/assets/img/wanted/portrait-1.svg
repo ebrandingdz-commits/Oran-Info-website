@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Portrait stylisé 1">
+<rect width="800" height="450" fill="#0B0B0D"/>
+<rect x="0" y="0" width="800" height="10" fill="#D90429"/>
+<path d="M212 450 C212 346 288 302 400 302 C512 302 588 346 588 450 Z" fill="#D90429"/>
+<rect x="372" y="262" width="56" height="60" fill="#FFFFFF"/>
+<ellipse cx="400" cy="190" rx="74" ry="92" fill="#FFFFFF"/>
+<path d="M322 186 C300 80 500 80 478 186 C468 132 332 132 322 186 Z" fill="#D90429"/>
+<rect x="0" y="398" width="800" height="6" fill="#D90429"/><rect x="0" y="404" width="800" height="46" fill="#0B0B0D"/>
+</svg>

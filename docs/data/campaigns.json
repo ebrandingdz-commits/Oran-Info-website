@@ -1,0 +1,17 @@
+[
+  {"id":"s-1","daysAgo":1,"raised":420000,"goal":1000000,
+   "fr":{"category":"Santé","title":"Équiper un dispensaire de quartier en matériel de premier secours","summary":"Campagne fictive : achat de tensiomètres, de matériel de stérilisation et de trousses de soins pour un dispensaire qui accueille chaque semaine des familles sans couverture."},
+   "ar":{"category":"الصحة","title":"تجهيز مستوصف حيّ بمعدات الإسعافات الأولية","summary":"حملة وهمية: شراء أجهزة قياس الضغط ومعدات التعقيم وحقائب العلاج لمستوصف يستقبل أسبوعياً عائلات بلا تغطية صحية."}},
+  {"id":"s-2","daysAgo":3,"raised":180000,"goal":350000,
+   "fr":{"category":"Solidarité","title":"Panier alimentaire pour quarante familles du quartier","summary":"Campagne fictive : constitution de paniers mensuels pour des familles dont les revenus se sont arrêtés, avec un suivi par des bénévoles du quartier."},
+   "ar":{"category":"تضامن","title":"سلة غذائية لأربعين أسرة من الحي","summary":"حملة وهمية: تجهيز سلال شهرية لأسر توقف دخلها، مع متابعة من متطوعي الحي."}},
+  {"id":"s-3","daysAgo":6,"raised":95000,"goal":240000,
+   "fr":{"category":"Éducation","title":"Kits scolaires pour la rentrée de cent vingt élèves","summary":"Campagne fictive : cartables, cahiers et fournitures pour des élèves d'écoles primaires du centre-ville dont les familles ne peuvent pas acheter le matériel."},
+   "ar":{"category":"التعليم","title":"حقائب مدرسية لمائة وعشرين تلميذاً مع الدخول المدرسي","summary":"حملة وهمية: محافظ ودفاتر ولوازم لتلاميذ مدارس ابتدائية بوسط المدينة لا تستطيع أسرهم شراء الأدوات."}},
+  {"id":"s-4","daysAgo":9,"raised":610000,"goal":600000,
+   "fr":{"category":"Logement","title":"Relogement temporaire après l'incendie d'un immeuble","summary":"Campagne fictive : loyers d'urgence pour huit familles sinistrées. L'objectif est atteint et les dossiers sont en cours de traitement."},
+   "ar":{"category":"السكن","title":"إيواء مؤقت بعد حريق في عمارة","summary":"حملة وهمية: إيجارات طارئة لثماني عائلات متضررة. تم بلوغ الهدف وجارٍ معالجة الملفات."}},
+  {"id":"s-5","daysAgo":12,"raised":30000,"goal":150000,
+   "fr":{"category":"Hiver","title":"Couvertures et vêtements chauds pour les nuits froides","summary":"Campagne fictive : achat de couvertures et de vêtements chauds pour des personnes qui dorment dans la rue lorsque la température baisse."},
+   "ar":{"category":"الشتاء","title":"بطانيات وملابس دافئة لليالي الباردة","summary":"حملة وهمية: شراء بطانيات وملابس شتوية لأشخاص يبيتون في الشارع حين تنخفض الحرارة."}}
+]

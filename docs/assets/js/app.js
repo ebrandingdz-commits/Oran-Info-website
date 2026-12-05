@@ -15,15 +15,30 @@
 	/* Sidebar periods never overlap: week = 1-6 days old, month = 7-30. */
 	var PERIODS = { all: [1, 30], week: [1, 6], month: [7, 30] };
 	var TYPES = { article: 'typeArticle', video: 'typeVideo', post: 'typePost' };
+	var CASE_STATUSES = { active: true, closed: true };
+
+	/* Image folders are a fixed allow-list. File names come from media-manifest.json and must match
+	 * MEDIA_FILE (same rule as scripts/sync-images.py). Anything else falls back to default.svg. */
+	var MEDIA_DIRS = { news: 'assets/img/news/', wanted: 'assets/img/wanted/', missing: 'assets/img/missing/', solidarite: 'assets/img/solidarite/' };
+	var MEDIA_FILE = /^[A-Za-z0-9][A-Za-z0-9._-]{0,100}\.(jpe?g|png|webp|svg)$/i;
 
 	var I18N = {
 		fr: {
-			brand: 'Oran Info', mainNav: 'Navigation principale', langGroup: 'Langue', navHome: 'Accueil', navTip: 'Proposer une info', credit: 'Réalisation',
+			brand: 'Oran Info', mainNav: 'Navigation principale', langGroup: 'Langue', navHome: 'Accueil', navDisparus: 'Disparus', navRecherches: 'Recherchés', navSolidarite: 'Solidarité', navTip: 'Signaler', credit: 'Réalisation',
 			homeTitle: 'Oran Info — L\'actualité d\'Oran', homeDesc: 'Oran Info : l\'actualité d\'Oran et d\'Algérie.', homeH1: 'L\'actualité d\'Oran',
 			contactTitle: 'Proposer une info — Oran Info', contactDesc: 'Proposez une information à la rédaction d\'Oran Info.',
+			disparusTitle: 'Disparus — Oran Info', disparusDesc: 'Dossiers fictifs de personnes disparues — Oran Info.', disparusH1: 'Personnes disparues',
+			recherchesTitle: 'Recherchés — Oran Info', recherchesDesc: 'Avis fictifs de personnes recherchées — Oran Info.', recherchesH1: 'Personnes recherchées',
+			fictionNotice: 'Contenu fictif à titre d\'exemple : aucun de ces faits ni de ces dossiers n\'est réel.',
 			heroLabel: 'À la une', prev: 'Précédent', next: 'Suivant', slide: 'Diapositive',
 			searchLabel: 'Rechercher une actualité', searchPlaceholder: 'Rechercher une actualité…', searchButton: 'Rechercher',
-			loading: 'Chargement…', loadError: 'Impossible de charger les actualités. Veuillez réessayer plus tard.', results: 'Résultats', empty: 'Aucune actualité trouvée.',
+			caseSearchLabel: 'Rechercher par nom, dossier ou zone', caseSearchPlaceholder: 'Rechercher par nom, dossier ou zone…', caseStatusLabel: 'Statut',
+			statusAll: 'Tous', statusOpen: 'En cours', statusWanted: 'Recherché', statusClosedMissing: 'Retrouvé', statusClosedWanted: 'Interpellé',
+			caseEmpty: 'Aucun dossier ne correspond à votre recherche.', caseAge: 'Âge (fourchette)', areaMissing: 'Dernière localisation', areaWanted: 'Zone signalée',
+			solidariteTitle: 'Solidarité — Oran Info', solidariteDesc: 'Campagnes humanitaires fictives — Oran Info.', solidariteH1: 'Campagnes de solidarité',
+			campaignNoPay: 'Ce site ne collecte aucun don. Pour participer ou poser une question, contactez la rédaction.', campaignRaised: 'Collecté', campaignGoal: 'Objectif',
+			campaignCurrency: 'DA', campaignReached: 'Objectif atteint', campaignContact: 'Contacter la rédaction', noCampaign: 'Aucune campagne en cours.',
+			loading: 'Chargement…', loadError: 'Impossible de charger les informations. Veuillez réessayer plus tard.', results: 'Résultats', empty: 'Aucune actualité trouvée.',
 			today: 'Aujourd\'hui', sideTitle: 'Semaine & mois', periodGroup: 'Période', all: 'Tout', week: 'Semaine', month: 'Mois',
 			typeArticle: 'Article', typeVideo: 'Vidéo', typePost: 'Post',
 			tipHeading: 'Proposer une info', tipIntro: 'Partagez une information avec la rédaction. Les champs marqués * sont obligatoires.',
@@ -36,12 +51,21 @@
 			errConfig: 'Le service d\'envoi est mal configuré.', errSend: 'L\'envoi a échoué. Veuillez réessayer plus tard.'
 		},
 		ar: {
-			brand: 'أورون إنفو', mainNav: 'التنقل الرئيسي', langGroup: 'اللغة', navHome: 'الرئيسية', navTip: 'أرسل خبراً', credit: 'تطوير',
+			brand: 'أورون إنفو', mainNav: 'التنقل الرئيسي', langGroup: 'اللغة', navHome: 'الرئيسية', navDisparus: 'المفقودون', navRecherches: 'المطلوبون', navSolidarite: 'حملات إنسانية', navTip: 'أرسل بلاغاً', credit: 'تطوير',
 			homeTitle: 'أورون إنفو — أخبار وهران', homeDesc: 'أورون إنفو: أخبار وهران والجزائر.', homeH1: 'أخبار وهران',
 			contactTitle: 'أرسل خبراً — أورون إنفو', contactDesc: 'أرسل خبراً إلى تحرير أورون إنفو.',
+			disparusTitle: 'المفقودون — أورون إنفو', disparusDesc: 'ملفات وهمية لأشخاص مفقودين — أورون إنفو.', disparusH1: 'الأشخاص المفقودون',
+			recherchesTitle: 'المطلوبون — أورون إنفو', recherchesDesc: 'إعلانات وهمية لأشخاص مطلوبين — أورون إنفو.', recherchesH1: 'الأشخاص المطلوبون',
+			fictionNotice: 'محتوى وهمي لأغراض العرض: لا تمثل هذه الأخبار ولا الملفات وقائع حقيقية.',
 			heroLabel: 'أبرز العناوين', prev: 'السابق', next: 'التالي', slide: 'الشريحة',
 			searchLabel: 'ابحث في الأخبار', searchPlaceholder: 'ابحث في الأخبار…', searchButton: 'بحث',
-			loading: 'جارٍ التحميل…', loadError: 'تعذر تحميل الأخبار. يرجى المحاولة لاحقاً.', results: 'النتائج', empty: 'لا توجد أخبار مطابقة.',
+			caseSearchLabel: 'ابحث بالاسم أو رقم الملف أو المنطقة', caseSearchPlaceholder: 'ابحث بالاسم أو رقم الملف أو المنطقة…', caseStatusLabel: 'الحالة',
+			statusAll: 'الكل', statusOpen: 'قيد المتابعة', statusWanted: 'مطلوب', statusClosedMissing: 'تم العثور عليه', statusClosedWanted: 'تم التوقيف',
+			caseEmpty: 'لا يوجد ملف يطابق بحثك.', caseAge: 'العمر (تقريبي)', areaMissing: 'آخر موقع معروف', areaWanted: 'المنطقة المبلّغ عنها',
+			solidariteTitle: 'حملات إنسانية — أورون إنفو', solidariteDesc: 'حملات إنسانية وهمية — أورون إنفو.', solidariteH1: 'حملات التضامن',
+			campaignNoPay: 'لا يجمع هذا الموقع أي تبرعات. للمشاركة أو لطرح سؤال، تواصلوا مع التحرير.', campaignRaised: 'تم جمعه', campaignGoal: 'الهدف',
+			campaignCurrency: 'دج', campaignReached: 'تم بلوغ الهدف', campaignContact: 'تواصل مع التحرير', noCampaign: 'لا توجد حملات حالياً.',
+			loading: 'جارٍ التحميل…', loadError: 'تعذر تحميل المعلومات. يرجى المحاولة لاحقاً.', results: 'النتائج', empty: 'لا توجد أخبار مطابقة.',
 			today: 'اليوم', sideTitle: 'الأسبوع والشهر', periodGroup: 'الفترة', all: 'الكل', week: 'الأسبوع', month: 'الشهر',
 			typeArticle: 'مقال', typeVideo: 'فيديو', typePost: 'منشور',
 			tipHeading: 'أرسل خبراً', tipIntro: 'شارك خبراً مع فريق التحرير. الحقول المعلمة بـ * مطلوبة.',
@@ -86,6 +110,20 @@
 		renderers.forEach(function (render) { render(); });
 	}
 
+	function loadJson(url) {
+		return fetch(url, { credentials: 'omit' }).then(function (response) {
+			if (!response.ok) {
+				throw new Error('HTTP ' + response.status);
+			}
+			return response.json();
+		});
+	}
+
+	/* A missing or broken manifest is not fatal: every category then uses its default.svg. */
+	function loadManifest() {
+		return loadJson('data/media-manifest.json').catch(function () { return null; });
+	}
+
 	/* Images from data must resolve to a same-origin http(s) URL; relative paths qualify. */
 	function safeImageUrl(raw) {
 		if (typeof raw !== 'string' || !raw) {
@@ -100,16 +138,39 @@
 		}
 	}
 
-	function image(src) {
+	/* Called once per item when data loads, never on render, so images do not reshuffle on search or language switch. */
+	function chooseMedia(manifest, category, explicit) {
+		var dir = MEDIA_DIRS[category];
+		if (!dir) {
+			return { src: '', fallback: '' };
+		}
+		/* An explicit "image" in the data is a bare file name, checked exactly like manifest names. */
+		if (typeof explicit === 'string' && MEDIA_FILE.test(explicit) && explicit.indexOf('..') === -1) {
+			return { src: dir + explicit, fallback: dir + 'default.svg' };
+		}
+		var names = manifest && Array.isArray(manifest[category]) ? manifest[category].filter(function (name) {
+			return typeof name === 'string' && MEDIA_FILE.test(name) && name.indexOf('..') === -1;
+		}) : [];
+		var name = names.length ? names[Math.floor(Math.random() * names.length)] : 'default.svg';
+		return { src: dir + name, fallback: dir + 'default.svg' };
+	}
+
+	function image(media) {
 		var img = el('img');
 		img.alt = '';
 		img.loading = 'eager';
 		img.width = 800;
 		img.height = 450;
-		var url = safeImageUrl(src);
-		if (url) {
-			img.src = url;
+		var backup = safeImageUrl(media.fallback);
+		var src = safeImageUrl(media.src) || backup;
+		if (src) {
+			img.src = src;
 		}
+		img.addEventListener('error', function () {
+			if (backup && img.getAttribute('src') !== backup) {
+				img.src = backup;
+			}
+		});
 		return img;
 	}
 
@@ -127,8 +188,8 @@
 		return String(text)
 			.toLowerCase()
 			.normalize('NFD')
-			.replace(/[\u0300-\u036f\u064B-\u065F\u0670\u0640]/g, '')
-			.replace(/\u2019/g, '\'')
+			.replace(/[̀-ًͯ-ٰٟـ]/g, '')
+			.replace(/’/g, '\'')
 			.replace(/ى/g, 'ي')
 			.replace(/ة/g, 'ه')
 			.trim();
@@ -141,6 +202,58 @@
 	function isArticle(item) {
 		return !!item && Number.isInteger(item.daysAgo) && item.daysAgo >= 0 &&
 			Object.prototype.hasOwnProperty.call(TYPES, item.type) && isText(item.fr) && isText(item.ar);
+	}
+
+	function isCaseText(value) {
+		return !!value && typeof value.identity === 'string' && typeof value.area === 'string' && typeof value.summary === 'string';
+	}
+
+	function isCase(item, kind) {
+		return !!item && item.kind === kind && CASE_STATUSES[item.status] === true &&
+			typeof item.caseId === 'string' && item.caseId.length > 0 && item.caseId.length <= 32 &&
+			Number.isInteger(item.daysAgo) && item.daysAgo >= 0 &&
+			Number.isInteger(item.ageMin) && Number.isInteger(item.ageMax) &&
+			isCaseText(item.fr) && isCaseText(item.ar);
+	}
+
+	/* Header hides on scroll down past its own height and returns on scroll up. Passive + rAF; never hidden while focus is inside it. */
+	function initHeader() {
+		var header = document.querySelector('[data-site-header]');
+		if (!header) {
+			return;
+		}
+		var lastY = window.scrollY;
+		var queued = false;
+
+		function setHidden(hidden) {
+			header.classList.toggle('is-hidden', hidden);
+		}
+
+		function update() {
+			queued = false;
+			var y = Math.max(0, window.scrollY);
+			if (y <= header.offsetHeight || header.contains(document.activeElement)) {
+				setHidden(false);
+				lastY = y;
+				return;
+			}
+			var delta = y - lastY;
+			if (delta > 8) {
+				setHidden(true);
+				lastY = y;
+			} else if (delta < -8) {
+				setHidden(false);
+				lastY = y;
+			}
+		}
+
+		window.addEventListener('scroll', function () {
+			if (!queued) {
+				queued = true;
+				window.requestAnimationFrame(update);
+			}
+		}, { passive: true });
+		header.addEventListener('focusin', function () { setHidden(false); });
 	}
 
 	/* Listeners are bound once; setItems() only replaces slide content. */
@@ -194,7 +307,7 @@
 		reduceMotion.addEventListener('change', schedule);
 
 		return function setItems(items) {
-			slides = items.map(function (item, i) {
+			slides = items.map(function (item) {
 				var text = item[lang];
 				var slide = el('article', 'hero__slide');
 				slide.setAttribute('aria-roledescription', 'slide');
@@ -202,7 +315,7 @@
 				var meta = el('div', 'meta');
 				meta.append(el('span', 'badge', text.category), dateElement(item.daysAgo));
 				body.append(meta, el('h2', '', text.title), el('p', '', text.summary));
-				slide.append(image(item.image), body);
+				slide.append(image(item.media), body);
 				return slide;
 			});
 			dots = slides.map(function (slide, i) {
@@ -237,7 +350,7 @@
 		body.append(el('span', 'badge badge--outline', text.category), el('h3', '', text.title), el('p', '', text.summary));
 
 		var media = el('div', 'post__media');
-		media.append(image(item.image));
+		media.append(image(item.media));
 		if (item.type === 'video') {
 			var play = el('span', 'play');
 			play.setAttribute('aria-hidden', 'true');
@@ -251,7 +364,7 @@
 		var row = el('li', 'item');
 		var box = el('div');
 		box.append(el('h3', '', item[lang].title), el('span', 'badge', t(item.daysAgo <= PERIODS.week[1] ? 'week' : 'month')));
-		row.append(image(item.image), box);
+		row.append(image(item.media), box);
 		return row;
 	}
 
@@ -310,21 +423,176 @@
 		}
 		renderers.push(renderAll);
 
-		fetch('data/news.json')
-			.then(function (response) {
-				if (!response.ok) {
-					throw new Error('HTTP ' + response.status);
-				}
-				return response.json();
-			})
-			.then(function (data) {
+		Promise.all([loadJson('data/news.json'), loadManifest()])
+			.then(function (results) {
+				var data = results[0];
+				var manifest = results[1];
 				articles = (Array.isArray(data) ? data : []).filter(isArticle)
-					.sort(function (a, b) { return a.daysAgo - b.daysAgo; });
+					.sort(function (a, b) { return a.daysAgo - b.daysAgo; })
+					.map(function (item) {
+						item.media = chooseMedia(manifest, 'news', item.image);
+						return item;
+					});
 				renderAll();
 			})
 			.catch(function () {
 				failed = true;
 				renderLists();
+			});
+	}
+
+	function statusKey(kind, status) {
+		if (status === 'active') {
+			return kind === 'wanted' ? 'statusWanted' : 'statusOpen';
+		}
+		return kind === 'wanted' ? 'statusClosedWanted' : 'statusClosedMissing';
+	}
+
+	function caseCard(item, kind) {
+		var text = item[lang];
+		var card = el('article', 'case');
+		var media = el('div', 'case__media');
+		media.append(image(item.media));
+
+		var body = el('div', 'case__body');
+		var top = el('div', 'meta');
+		top.append(el('span', 'badge' + (item.status === 'closed' ? ' badge--dark' : ''), t(statusKey(kind, item.status))), el('span', 'case__id', item.caseId));
+		var facts = el('dl');
+		facts.append(el('dt', '', t('caseAge')), el('dd', '', item.ageMin + '–' + item.ageMax));
+		facts.append(el('dt', '', t(kind === 'wanted' ? 'areaWanted' : 'areaMissing')), el('dd', '', text.area));
+		body.append(top, el('h2', '', text.identity), facts, el('p', '', text.summary), dateElement(item.daysAgo));
+
+		card.append(media, body);
+		return card;
+	}
+
+	/* Shared by disparus.html (kind "missing") and recherches.html (kind "wanted"). */
+	function initCases(grid) {
+		var kind = grid.dataset.caseKind === 'wanted' ? 'wanted' : 'missing';
+		var form = document.querySelector('[data-case-form]');
+		var status = document.querySelector('[data-case-status]');
+		var filter = document.querySelector('[data-case-filter]');
+		var cases = null;
+		var failed = false;
+
+		/* The status line is script-managed from here on, not by applyLanguage(). */
+		status.removeAttribute('data-i18n');
+
+		function render() {
+			if (!cases) {
+				status.textContent = t(failed ? 'loadError' : 'loading');
+				return;
+			}
+			var query = normalize(form.elements.q.value);
+			var state = filter.value;
+			var matches = cases.filter(function (item) {
+				var text = item[lang];
+				return (state === 'all' || item.status === state) &&
+					(!query || normalize([text.identity, text.area, text.summary, item.caseId].join(' ')).indexOf(query) !== -1);
+			});
+			grid.replaceChildren.apply(grid, matches.length ? matches.map(function (item) { return caseCard(item, kind); }) : [el('p', 'empty', t('caseEmpty'))]);
+			status.textContent = query || state !== 'all' ? t('results') + ' : ' + matches.length : '';
+		}
+
+		renderers.push(render);
+		form.addEventListener('submit', function (event) {
+			event.preventDefault();
+			render();
+		});
+		form.elements.q.addEventListener('input', render);
+		filter.addEventListener('change', render);
+
+		Promise.all([loadJson('data/cases.json'), loadManifest()])
+			.then(function (results) {
+				var data = results[0];
+				var manifest = results[1];
+				cases = (Array.isArray(data) ? data : []).filter(function (item) { return isCase(item, kind); })
+					.sort(function (a, b) { return a.daysAgo - b.daysAgo; })
+					.map(function (item) {
+						item.media = chooseMedia(manifest, kind, item.image);
+						return item;
+					});
+				render();
+			})
+			.catch(function () {
+				failed = true;
+				render();
+			});
+	}
+
+	function isCampaign(item) {
+		return !!item && Number.isInteger(item.daysAgo) && item.daysAgo >= 0 &&
+			Number.isInteger(item.raised) && item.raised >= 0 &&
+			Number.isInteger(item.goal) && item.goal > 0 &&
+			isText(item.fr) && isText(item.ar);
+	}
+
+	function amount(value) {
+		return new Intl.NumberFormat(lang === 'ar' ? 'ar-DZ' : 'fr-DZ').format(value) + ' ' + t('campaignCurrency');
+	}
+
+	/* The bar uses the native <progress> element; its width is never set through an inline style (CSP). */
+	function campaignCard(item) {
+		var text = item[lang];
+		var shown = Math.min(item.raised, item.goal);
+		var percent = Math.round((shown / item.goal) * 100);
+		var card = el('article', 'case');
+		var media = el('div', 'case__media');
+		media.append(image(item.media));
+
+		var body = el('div', 'case__body');
+		var top = el('div', 'meta');
+		top.append(el('span', 'badge', text.category), dateElement(item.daysAgo));
+		var bar = el('progress');
+		bar.setAttribute('max', String(item.goal));
+		bar.setAttribute('value', String(shown));
+		bar.setAttribute('aria-label', text.title);
+		var facts = el('dl');
+		facts.append(el('dt', '', t('campaignRaised')), el('dd', '', amount(item.raised)));
+		facts.append(el('dt', '', t('campaignGoal')), el('dd', '', amount(item.goal)));
+		var pct = el('p', 'campaign__status', item.raised >= item.goal ? t('campaignReached') : percent + ' %');
+		var link = el('a', 'btn campaign__btn', t('campaignContact'));
+		link.href = 'contact.html';
+		body.append(top, el('h2', '', text.title), el('p', '', text.summary), bar, facts, pct, link);
+
+		card.append(media, body);
+		return card;
+	}
+
+	function initCampaigns(grid) {
+		var status = document.querySelector('[data-campaign-status]');
+		var campaigns = null;
+		var failed = false;
+
+		/* The status line is script-managed from here on, not by applyLanguage(). */
+		status.removeAttribute('data-i18n');
+
+		function render() {
+			if (!campaigns) {
+				status.textContent = t(failed ? 'loadError' : 'loading');
+				return;
+			}
+			grid.replaceChildren.apply(grid, campaigns.length ? campaigns.map(campaignCard) : [el('p', 'empty', t('noCampaign'))]);
+			status.textContent = '';
+		}
+
+		renderers.push(render);
+
+		Promise.all([loadJson('data/campaigns.json'), loadManifest()])
+			.then(function (results) {
+				var data = results[0];
+				var manifest = results[1];
+				campaigns = (Array.isArray(data) ? data : []).filter(isCampaign)
+					.sort(function (a, b) { return a.daysAgo - b.daysAgo; })
+					.map(function (item) {
+						item.media = chooseMedia(manifest, 'solidarite', item.image);
+						return item;
+					});
+				render();
+			})
+			.catch(function () {
+				failed = true;
+				render();
 			});
 	}
 
@@ -454,9 +722,19 @@
 		});
 	});
 
+	initHeader();
+
 	var feed = document.querySelector('[data-feed]');
 	if (feed) {
 		initHome(feed);
+	}
+	var caseGrid = document.querySelector('[data-case-grid]');
+	if (caseGrid) {
+		initCases(caseGrid);
+	}
+	var campaignGrid = document.querySelector('[data-campaign-grid]');
+	if (campaignGrid) {
+		initCampaigns(campaignGrid);
 	}
 	var tipForm = document.querySelector('[data-tip-form]');
 	if (tipForm) {

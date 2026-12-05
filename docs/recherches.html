@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self';">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="referrer" content="strict-origin-when-cross-origin">
+	<meta name="robots" content="noindex">
+	<meta name="author" content="dxtr_dev / ebraind">
+	<meta name="theme-color" content="#0B0B0D">
+	<meta name="description" content="Avis fictifs de personnes recherchées — Oran Info." data-i18n-content="recherchesDesc">
+	<title data-i18n="recherchesTitle">Recherchés — Oran Info</title>
+	<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="assets/css/style.css">
+	<script src="assets/js/lang.js"></script>
+	<script src="assets/js/app.js" defer></script>
+</head>
+<body>
+<header class="site-header" data-site-header>
+	<a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span><span data-i18n="brand">Oran Info</span></a>
+	<nav class="nav" aria-label="Navigation principale" data-i18n-aria="mainNav">
+		<a href="index.html" data-i18n="navHome">Accueil</a>
+		<a href="disparus.html" data-i18n="navDisparus">Disparus</a>
+		<a href="recherches.html" data-i18n="navRecherches" aria-current="page">Recherchés</a>
+		<a href="solidarite.html" data-i18n="navSolidarite">Solidarité</a>
+		<a href="contact.html" data-i18n="navTip">Signaler</a>
+	</nav>
+	<div class="lang" role="group" aria-label="Langue" data-i18n-aria="langGroup">
+		<button type="button" lang="fr" data-lang="fr" aria-pressed="true">FR</button>
+		<span aria-hidden="true">|</span>
+		<button type="button" lang="ar" data-lang="ar" aria-pressed="false">AR</button>
+	</div>
+</header>
+<main>
+	<div class="page-head">
+		<h1 data-i18n="recherchesH1">Personnes recherchées</h1>
+		<p class="fiction" data-i18n="fictionNotice">Contenu fictif à titre d'exemple : aucun de ces dossiers n'est réel.</p>
+	</div>
+	<form class="search" role="search" data-case-form method="post">
+		<label class="sr-only" for="case-q" data-i18n="caseSearchLabel">Rechercher par nom, dossier ou zone</label>
+		<input id="case-q" name="q" type="search" maxlength="100" autocomplete="off" placeholder="Rechercher par nom, dossier ou zone…" data-i18n-placeholder="caseSearchPlaceholder">
+		<label class="sr-only" for="case-status" data-i18n="caseStatusLabel">Statut</label>
+		<select id="case-status" name="status" data-case-filter>
+			<option value="all" data-i18n="statusAll">Tous</option>
+			<option value="active" data-i18n="statusOpen">En cours</option>
+			<option value="closed" data-i18n="statusClosedWanted">Interpellé</option>
+		</select>
+		<button class="btn" type="submit" data-i18n="searchButton">Rechercher</button>
+	</form>
+	<p class="status" data-case-status role="status" data-i18n="loading">Chargement…</p>
+	<div class="cases" data-case-grid data-case-kind="wanted"></div>
+</main>
+<footer class="site-footer">
+	<span data-i18n="fictionNotice">Contenu fictif à titre d'exemple : aucun de ces faits n'est réel.</span>
+	<span><span data-i18n="credit">Réalisation</span> <a href="https://freelance.ebraind.com/portfolio/benfettouma-wail-abderrahmane/" target="_blank" rel="noopener noreferrer"><bdi>dxtr_dev / ebraind</bdi></a></span>
+</footer>
+</body>
+</html>

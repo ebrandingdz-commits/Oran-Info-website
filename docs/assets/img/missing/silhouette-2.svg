@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Silhouette">
+<rect width="800" height="450" fill="#D90429"/>
+<rect x="0" y="380" width="800" height="70" fill="#0B0B0D"/>
+<circle cx="400" cy="178" r="60" fill="#0B0B0D"/>
+<path d="M290 380 C290 300 340 262 400 262 C460 262 510 300 510 380 Z" fill="#0B0B0D"/>
+</svg>

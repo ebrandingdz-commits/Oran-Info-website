@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self';">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="referrer" content="strict-origin-when-cross-origin">
+	<meta name="robots" content="noindex">
+	<meta name="author" content="dxtr_dev / ebraind">
+	<meta name="theme-color" content="#0B0B0D">
+	<meta name="description" content="Campagnes humanitaires fictives — Oran Info." data-i18n-content="solidariteDesc">
+	<title data-i18n="solidariteTitle">Solidarité — Oran Info</title>
+	<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="assets/css/style.css">
+	<script src="assets/js/lang.js"></script>
+	<script src="assets/js/app.js" defer></script>
+</head>
+<body>
+<header class="site-header" data-site-header>
+	<a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span><span data-i18n="brand">Oran Info</span></a>
+	<nav class="nav" aria-label="Navigation principale" data-i18n-aria="mainNav">
+		<a href="index.html" data-i18n="navHome">Accueil</a>
+		<a href="disparus.html" data-i18n="navDisparus">Disparus</a>
+		<a href="recherches.html" data-i18n="navRecherches">Recherchés</a>
+		<a href="solidarite.html" data-i18n="navSolidarite" aria-current="page">Solidarité</a>
+		<a href="contact.html" data-i18n="navTip">Signaler</a>
+	</nav>
+	<div class="lang" role="group" aria-label="Langue" data-i18n-aria="langGroup">
+		<button type="button" lang="fr" data-lang="fr" aria-pressed="true">FR</button>
+		<span aria-hidden="true">|</span>
+		<button type="button" lang="ar" data-lang="ar" aria-pressed="false">AR</button>
+	</div>
+</header>
+<main>
+	<div class="page-head">
+		<h1 data-i18n="solidariteH1">Campagnes de solidarité</h1>
+		<p class="fiction" data-i18n="fictionNotice">Contenu fictif à titre d'exemple : aucun de ces faits ni de ces dossiers n'est réel.</p>
+		<p class="fiction" data-i18n="campaignNoPay">Ce site ne collecte aucun don. Pour participer ou poser une question, contactez la rédaction.</p>
+	</div>
+	<p class="status" data-campaign-status role="status" data-i18n="loading">Chargement…</p>
+	<div class="cases" data-campaign-grid></div>
+</main>
+<footer class="site-footer">
+	<span data-i18n="fictionNotice">Contenu fictif à titre d'exemple : aucun de ces faits ni de ces dossiers n'est réel.</span>
+	<span><span data-i18n="credit">Réalisation</span> <a href="https://freelance.ebraind.com/portfolio/benfettouma-wail-abderrahmane/" target="_blank" rel="noopener noreferrer"><bdi>dxtr_dev / ebraind</bdi></a></span>
+</footer>
+</body>
+</html>

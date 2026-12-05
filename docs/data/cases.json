@@ -1,0 +1,322 @@
+[
+  {
+    "id": "m-1",
+    "kind": "missing",
+    "caseId": "DP-26-011",
+    "status": "active",
+    "daysAgo": 2,
+    "ageMin": 24,
+    "ageMax": 30,
+    "fr": {
+      "identity": "Initiales Y. B.",
+      "area": "Oran — Est",
+      "summary": "Vu pour la dernière fois en soirée, en sortant d'un café. Ses proches demandent à toute personne ayant des informations de contacter les services de sécurité."
+    },
+    "ar": {
+      "identity": "الأحرف الأولى: ي. ب.",
+      "area": "وهران — شرق",
+      "summary": "شوهد آخر مرة مساءً وهو يغادر مقهى. يطلب ذووه من كل من لديه معلومات الاتصال بمصالح الأمن."
+    },
+    "image": "portrait-1.svg"
+  },
+  {
+    "id": "m-2",
+    "kind": "missing",
+    "caseId": "DP-26-012",
+    "status": "active",
+    "daysAgo": 5,
+    "ageMin": 34,
+    "ageMax": 40,
+    "fr": {
+      "identity": "Initiales K. M.",
+      "area": "Oran — Ouest",
+      "summary": "Absence signalée depuis deux jours. Son téléphone ne répond plus depuis la dernière fois qu'il a été vu près d'un marché."
+    },
+    "ar": {
+      "identity": "الأحرف الأولى: ك. م.",
+      "area": "وهران — غرب",
+      "summary": "أُبلغ عن غيابه منذ يومين. هاتفه لا يجيب منذ آخر مرة شوهد فيها قرب سوق."
+    },
+    "image": "portrait-2.svg"
+  },
+  {
+    "id": "m-3",
+    "kind": "missing",
+    "caseId": "DP-26-009",
+    "status": "closed",
+    "daysAgo": 9,
+    "ageMin": 40,
+    "ageMax": 50,
+    "fr": {
+      "identity": "Initiales A. T.",
+      "area": "Oran — Centre",
+      "summary": "Retrouvé sain et sauf quelques jours plus tard. Le dossier est clos."
+    },
+    "ar": {
+      "identity": "الأحرف الأولى: أ. ت.",
+      "area": "وهران — وسط",
+      "summary": "عُثر عليه بخير بعد أيام. أُغلق الملف."
+    },
+    "image": "portrait-3.svg"
+  },
+  {
+    "id": "m-4",
+    "kind": "missing",
+    "caseId": "DP-26-013",
+    "status": "active",
+    "daysAgo": 12,
+    "ageMin": 19,
+    "ageMax": 23,
+    "fr": {
+      "identity": "Initiales S. D.",
+      "area": "Oran — Centre",
+      "summary": "A quitté son domicile sans laisser de message. Son téléphone est éteint depuis trois jours."
+    },
+    "ar": {
+      "identity": "الأحرف الأولى: س. د.",
+      "area": "وهران — وسط",
+      "summary": "غادر منزله دون أن يترك أي رسالة. هاتفه مغلق منذ ثلاثة أيام."
+    },
+    "image": "portrait-4.svg"
+  },
+  {
+    "id": "m-5",
+    "kind": "missing",
+    "caseId": "DP-26-004",
+    "status": "active",
+    "daysAgo": 15,
+    "ageMin": 60,
+    "ageMax": 68,
+    "fr": {
+      "identity": "Initiales H. L.",
+      "area": "Oran — Sud",
+      "summary": "Absence signalée par la famille après une sortie chez un médecin. Des recherches sont organisées dans le secteur."
+    },
+    "ar": {
+      "identity": "الأحرف الأولى: ه. ل.",
+      "area": "وهران — جنوب",
+      "summary": "أبلغت العائلة عن غيابه بعد خروجه لزيارة طبيب. تُنظَّم عمليات بحث في المنطقة."
+    },
+    "image": "portrait-1.svg"
+  },
+  {
+    "id": "m-6",
+    "kind": "missing",
+    "caseId": "DP-26-002",
+    "status": "closed",
+    "daysAgo": 21,
+    "ageMin": 28,
+    "ageMax": 35,
+    "fr": {
+      "identity": "Initiales N. F.",
+      "area": "Oran — Ouest",
+      "summary": "Dossier clos : la personne a été retrouvée."
+    },
+    "ar": {
+      "identity": "الأحرف الأولى: ن. ف.",
+      "area": "وهران — غرب",
+      "summary": "أُغلق الملف: تم العثور على الشخص."
+    },
+    "image": "portrait-2.svg"
+  },
+  {
+    "id": "m-7",
+    "kind": "missing",
+    "caseId": "DP-26-014",
+    "status": "active",
+    "daysAgo": 24,
+    "ageMin": 22,
+    "ageMax": 28,
+    "fr": {
+      "identity": "Initiales R. G.",
+      "area": "Oran — Est",
+      "summary": "Dernière localisation signalée près d'une gare routière. Son avis de recherche a été diffusé sur les réseaux locaux."
+    },
+    "ar": {
+      "identity": "الأحرف الأولى: ر. غ.",
+      "area": "وهران — شرق",
+      "summary": "آخر موقع معروف قرب محطة للحافلات. نُشر نداء البحث على الشبكات المحلية."
+    },
+    "image": "portrait-3.svg"
+  },
+  {
+    "id": "m-8",
+    "kind": "missing",
+    "caseId": "DP-26-007",
+    "status": "active",
+    "daysAgo": 28,
+    "ageMin": 45,
+    "ageMax": 55,
+    "fr": {
+      "identity": "Initiales B. Z.",
+      "area": "Oran — Ouest",
+      "summary": "Disparition signalée après un départ à pied de son domicile. La famille reste sans nouvelles."
+    },
+    "ar": {
+      "identity": "الأحرف الأولى: ب. ز.",
+      "area": "وهران — غرب",
+      "summary": "أُبلغ عن اختفائه بعد أن غادر منزله سيراً على الأقدام. ولم تصل العائلة بعدُ أي أخبار."
+    },
+    "image": "portrait-4.svg"
+  },
+  {
+    "id": "w-1",
+    "kind": "wanted",
+    "caseId": "RC-26-031",
+    "status": "active",
+    "daysAgo": 1,
+    "ageMin": 26,
+    "ageMax": 34,
+    "fr": {
+      "identity": "Alias « Le Rouge »",
+      "area": "Oran — Centre",
+      "summary": "Recherché dans le cadre de vols avec effraction dans plusieurs appartements. Ne pas intervenir soi-même : signalez toute information aux services compétents."
+    },
+    "ar": {
+      "identity": "اسم مستعار « الأحمر »",
+      "area": "وهران — وسط",
+      "summary": "مطلوب في قضايا سرقة بالكسر في عدة شقق. لا تتدخلوا بأنفسكم، وأبلغوا الجهات المختصة بأي معلومة."
+    },
+    "image": "portrait-1.svg"
+  },
+  {
+    "id": "w-2",
+    "kind": "wanted",
+    "caseId": "RC-26-028",
+    "status": "active",
+    "daysAgo": 3,
+    "ageMin": 30,
+    "ageMax": 42,
+    "fr": {
+      "identity": "Initiales M. A.",
+      "area": "Oran — Est",
+      "summary": "Mandat délivré dans une affaire d'escroquerie par faux virements. Il est soupçonné d'avoir agi avec deux complices."
+    },
+    "ar": {
+      "identity": "الأحرف الأولى: م. أ.",
+      "area": "وهران — شرق",
+      "summary": "صدر أمر بالقبض في قضية احتيال بتحويلات مزيفة. يُشتبه في أنه تصرّف بمساعدة شريكين."
+    },
+    "image": "portrait-2.svg"
+  },
+  {
+    "id": "w-3",
+    "kind": "wanted",
+    "caseId": "RC-26-022",
+    "status": "closed",
+    "daysAgo": 6,
+    "ageMin": 25,
+    "ageMax": 33,
+    "fr": {
+      "identity": "Alias « Abou Nour »",
+      "area": "Oran — Port",
+      "summary": "Interpellé lors d'une opération de contrôle. Le dossier a été transmis à la justice."
+    },
+    "ar": {
+      "identity": "اسم مستعار « أبو نور »",
+      "area": "وهران — الميناء",
+      "summary": "أُوقف خلال عملية تفتيش. أُحيل الملف إلى القضاء."
+    },
+    "image": "portrait-3.svg"
+  },
+  {
+    "id": "w-4",
+    "kind": "wanted",
+    "caseId": "RC-26-019",
+    "status": "active",
+    "daysAgo": 9,
+    "ageMin": 21,
+    "ageMax": 29,
+    "fr": {
+      "identity": "Initiales L. H.",
+      "area": "Oran — Est",
+      "summary": "Recherché pour vol de véhicule et refus d'obtempérer lors d'un contrôle routier."
+    },
+    "ar": {
+      "identity": "الأحرف الأولى: ل. ه.",
+      "area": "وهران — شرق",
+      "summary": "مطلوب بتهمة سرقة مركبة وعدم الامتثال لأمر التوقف في نقطة مراقبة طرقية."
+    },
+    "image": "portrait-4.svg"
+  },
+  {
+    "id": "w-5",
+    "kind": "wanted",
+    "caseId": "RC-26-016",
+    "status": "active",
+    "daysAgo": 13,
+    "ageMin": 35,
+    "ageMax": 45,
+    "fr": {
+      "identity": "Alias « Le Chef »",
+      "area": "Oran — Ouest",
+      "summary": "Visé par un mandat dans une enquête sur la revente de produits contrefaits."
+    },
+    "ar": {
+      "identity": "اسم مستعار « الزعيم »",
+      "area": "وهران — غرب",
+      "summary": "صدر بحقه أمر بالقبض ضمن تحقيق في إعادة بيع منتجات مقلدة."
+    },
+    "image": "portrait-1.svg"
+  },
+  {
+    "id": "w-6",
+    "kind": "wanted",
+    "caseId": "RC-26-011",
+    "status": "closed",
+    "daysAgo": 16,
+    "ageMin": 27,
+    "ageMax": 36,
+    "fr": {
+      "identity": "Initiales K. S.",
+      "area": "Oran — Centre",
+      "summary": "Interpellé après une plainte pour agression. Présenté au parquet."
+    },
+    "ar": {
+      "identity": "الأحرف الأولى: ك. س.",
+      "area": "وهران — وسط",
+      "summary": "أُوقف إثر شكوى بالاعتداء، وعُرض على النيابة."
+    },
+    "image": "portrait-2.svg"
+  },
+  {
+    "id": "w-7",
+    "kind": "wanted",
+    "caseId": "RC-26-008",
+    "status": "active",
+    "daysAgo": 19,
+    "ageMin": 38,
+    "ageMax": 48,
+    "fr": {
+      "identity": "Initiales Y. M.",
+      "area": "Oran — Sud",
+      "summary": "Recherché pour non-présentation à une audience dans une affaire de chèques sans provision."
+    },
+    "ar": {
+      "identity": "الأحرف الأولى: ي. م.",
+      "area": "وهران — جنوب",
+      "summary": "مطلوب لعدم الحضور إلى جلسة في قضية شيكات بدون رصيد."
+    },
+    "image": "portrait-3.svg"
+  },
+  {
+    "id": "w-8",
+    "kind": "wanted",
+    "caseId": "RC-26-003",
+    "status": "active",
+    "daysAgo": 25,
+    "ageMin": 44,
+    "ageMax": 55,
+    "fr": {
+      "identity": "Alias « Le Vieux »",
+      "area": "Oran — Port",
+      "summary": "Soupçonné d'être impliqué dans un trafic de marchandises de contrebande au port."
+    },
+    "ar": {
+      "identity": "اسم مستعار « العجوز »",
+      "area": "وهران — الميناء",
+      "summary": "يُشتبه في تورطه في تهريب بضائع عبر الميناء."
+    },
+    "image": "portrait-4.svg"
+  }
+]

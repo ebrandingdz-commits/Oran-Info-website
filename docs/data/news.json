@@ -1,44 +1,359 @@
 [
-  {"id":1,"daysAgo":0,"type":"article","featured":true,"image":"assets/img/news-1.svg",
-   "fr":{"category":"Ville","title":"Front de mer : la promenade où Oran regarde le large","summary":"Le boulevard qui surplombe le port reste l'un des lieux préférés pour marcher en fin de journée, entre façades blanches, palmiers et vue sur la baie."},
-   "ar":{"category":"المدينة","title":"واجهة البحر: الممشى الذي تطلّ منه وهران على الأفق","summary":"يبقى الشارع المشرف على الميناء من أحبّ الأماكن للتجول آخر النهار، بين الواجهات البيضاء وأشجار النخيل وإطلالة الخليج."}},
-  {"id":2,"daysAgo":0,"type":"video","featured":true,"image":"assets/img/news-2.svg",
-   "fr":{"category":"Patrimoine","title":"Santa Cruz, la vigie qui domine la baie d'Oran","summary":"Perché sur les hauteurs du Murdjadjo, le fort offre l'une des vues les plus larges sur la ville, le port et la Méditerranée."},
-   "ar":{"category":"التراث","title":"سانتا كروز: الحصن الذي يحرس خليج وهران","summary":"من أعالي جبل مرجاجو يمنح الحصن واحدة من أوسع الإطلالات على المدينة والميناء والبحر الأبيض المتوسط."}},
-  {"id":3,"daysAgo":0,"type":"post","featured":false,"image":"assets/img/news-3.svg",
-   "fr":{"category":"Cuisine","title":"La calentica, une saveur de rue qui rassemble","summary":"Farine de pois chiches, four bien chaud, une pincée de cumin et parfois un peu de harissa : un classique simple que l'on partage volontiers."},
-   "ar":{"category":"المطبخ","title":"الكرنتيكا: نكهة الشارع التي تجمع الناس","summary":"دقيق الحمص وفرن ساخن ورشة كمون وقليل من الهريسة أحياناً: أكلة بسيطة وعريقة يحلو تقاسمها."}},
-  {"id":4,"daysAgo":0,"type":"article","featured":false,"image":"assets/img/news-4.svg",
-   "fr":{"category":"Culture","title":"Le raï, une voix de l'Ouest algérien écoutée dans le monde","summary":"Né dans l'Ouest algérien, ce genre mêle poésie populaire et rythmes modernes. Il continue d'accompagner les fêtes et les trajets du quotidien."},
-   "ar":{"category":"الثقافة","title":"الراي: صوت الغرب الجزائري المسموع في العالم","summary":"وُلد هذا الفن في الغرب الجزائري ويمزج بين الشعر الشعبي والإيقاعات الحديثة، ولا يزال يرافق الأفراح ويوميات الناس."}},
-  {"id":5,"daysAgo":0,"type":"post","featured":false,"image":"assets/img/news-5.svg",
-   "fr":{"category":"Quartiers","title":"Sidi El Houari, la mémoire des vieilles pierres","summary":"Dans le vieux quartier, les ruelles racontent des siècles d'influences andalouses, espagnoles, ottomanes et françaises."},
-   "ar":{"category":"الأحياء","title":"سيدي الهواري: ذاكرة الحجارة العتيقة","summary":"تروي أزقة الحي القديم قروناً من التأثيرات الأندلسية والإسبانية والعثمانية والفرنسية."}},
-  {"id":6,"daysAgo":2,"type":"video","featured":true,"image":"assets/img/news-6.svg",
-   "fr":{"category":"Littoral","title":"Les Andalouses, la côte à l'ouest d'Oran","summary":"Sable, mer et collines : un décor familier des journées en famille."},
-   "ar":{"category":"الساحل","title":"الأندلسيات: شاطئ غرب وهران","summary":"رمال وبحر وتلال: ديكور مألوف لأيام العائلات."}},
-  {"id":7,"daysAgo":3,"type":"article","featured":false,"image":"assets/img/news-7.svg",
-   "fr":{"category":"Architecture","title":"Place du 1er Novembre, le cœur monumental de la ville","summary":"Le théâtre et l'hôtel de ville composent l'un des ensembles les plus reconnaissables d'Oran."},
-   "ar":{"category":"العمارة","title":"ساحة أول نوفمبر: القلب العمراني للمدينة","summary":"يشكّل المسرح ومقر البلدية أحد أشهر المشاهد العمرانية في وهران."}},
-  {"id":8,"daysAgo":5,"type":"post","featured":false,"image":"assets/img/news-8.svg",
-   "fr":{"category":"Nature","title":"Le Murdjadjo, un balcon boisé au-dessus de la ville","summary":"Une montée prisée pour prendre l'air et voir Oran d'en haut."},
-   "ar":{"category":"الطبيعة","title":"مرجاجو: شرفة غابية فوق المدينة","summary":"مرتفع محبوب لاستنشاق الهواء ورؤية وهران من الأعلى."}},
-  {"id":9,"daysAgo":6,"type":"article","featured":false,"image":"assets/img/news-9.svg",
-   "fr":{"category":"Symboles","title":"Les lions d'Oran, un emblème qui traverse le temps","summary":"Le nom de la ville est souvent associé aux lions, présents jusque devant l'hôtel de ville."},
-   "ar":{"category":"الرموز","title":"أسود وهران: شعار يعبر الأزمنة","summary":"كثيراً ما يُربط اسم المدينة بالأسود، وتمثالاها قائمان أمام مقر البلدية."}},
-  {"id":10,"daysAgo":9,"type":"article","featured":false,"image":"assets/img/news-10.svg",
-   "fr":{"category":"Patrimoine","title":"La mosquée du Pacha, héritage de l'époque ottomane","summary":"Édifiée à la fin du XVIIIe siècle, elle marque le paysage de Sidi El Houari."},
-   "ar":{"category":"التراث","title":"مسجد الباشا: إرث من العهد العثماني","summary":"شُيّد في أواخر القرن الثامن عشر، وهو من معالم سيدي الهواري."}},
-  {"id":11,"daysAgo":13,"type":"video","featured":false,"image":"assets/img/news-11.svg",
-   "fr":{"category":"Mer","title":"Le port, horizon quotidien des Oranais","summary":"Grues, bateaux et mouettes : un spectacle visible depuis les hauteurs du boulevard."},
-   "ar":{"category":"البحر","title":"الميناء: أفق الوهرانيين اليومي","summary":"رافعات وسفن ونوارس: مشهد يُرى من أعلى الشارع المطل على البحر."}},
-  {"id":12,"daysAgo":18,"type":"article","featured":false,"image":"assets/img/news-12.svg",
-   "fr":{"category":"Musées","title":"Le musée Ahmed Zabana, une porte sur l'histoire","summary":"Archéologie, sciences naturelles et beaux-arts réunis sous un même toit."},
-   "ar":{"category":"المتاحف","title":"متحف أحمد زبانة: نافذة على التاريخ","summary":"الآثار والعلوم الطبيعية والفنون الجميلة تحت سقف واحد."}},
-  {"id":13,"daysAgo":22,"type":"post","featured":false,"image":"assets/img/news-13.svg",
-   "fr":{"category":"Traditions","title":"Le thé du soir, un rendez-vous de famille","summary":"Un plateau, quelques douceurs et des conversations qui durent."},
-   "ar":{"category":"التقاليد","title":"شاي المساء: موعد العائلة","summary":"صينية وبعض الحلويات وأحاديث تطول."}},
-  {"id":14,"daysAgo":28,"type":"article","featured":false,"image":"assets/img/news-14.svg",
-   "fr":{"category":"Algérie","title":"La Méditerranée, trait d'union des villes algériennes","summary":"D'ouest en est, la côte relie des ports aux histoires différentes."},
-   "ar":{"category":"الجزائر","title":"المتوسط: حلقة وصل بين المدن الجزائرية","summary":"من الغرب إلى الشرق يربط الساحل موانئ لكل منها حكايتها."}}
+  {
+    "id": 1,
+    "daysAgo": 0,
+    "type": "article",
+    "featured": true,
+    "fr": {
+      "category": "Justice",
+      "title": "Tribunal d'Oran : cinq ans de prison requis dans une affaire d'escroquerie en ligne",
+      "summary": "Le parquet a requis cinq ans de prison contre un prévenu accusé d'avoir vendu de fausses pièces détachées sur internet. Le verdict est attendu la semaine prochaine."
+    },
+    "ar": {
+      "category": "العدالة",
+      "title": "محكمة وهران: طلب الحكم بخمس سنوات سجناً في قضية احتيال إلكتروني",
+      "summary": "طالبت النيابة بعقوبة خمس سنوات حبساً ضد متهم باع قطع غيار مزيفة عبر الإنترنت. ومن المنتظر النطق بالحكم الأسبوع المقبل."
+    }
+  },
+  {
+    "id": 2,
+    "daysAgo": 0,
+    "type": "video",
+    "featured": true,
+    "fr": {
+      "category": "Sécurité",
+      "title": "Patrouilles de nuit : trois suspects interpellés après une série de vols de véhicules",
+      "summary": "Une opération coordonnée entre les services de sécurité de quartier a permis d'arrêter trois personnes soupçonnées d'être liées à des vols de véhicules dans l'est de la ville."
+    },
+    "ar": {
+      "category": "الأمن",
+      "title": "دوريات ليلية: توقيف ثلاثة مشتبه بهم بعد سلسلة سرقات مركبات",
+      "summary": "أسفرت عملية منسقة بين مصالح الأمن الحضري عن توقيف ثلاثة أشخاص يُشتبه في صلتهم بسرقة مركبات في شرق المدينة."
+    }
+  },
+  {
+    "id": 3,
+    "daysAgo": 0,
+    "type": "post",
+    "featured": false,
+    "fr": {
+      "category": "Cybercriminalité",
+      "title": "Faux colis : une cellule présumée d'arnaqueurs démantelée",
+      "summary": "Plusieurs plaintes de particuliers ont conduit à la saisie de cartes SIM et de matériel informatique. Les enquêteurs vérifient les liens avec d'autres dossiers."
+    },
+    "ar": {
+      "category": "الجريمة الإلكترونية",
+      "title": "طرود مزيفة: تفكيك خلية مشتبه بها في عمليات احتيال",
+      "summary": "أدت عدة شكاوى من مواطنين إلى حجز بطاقات SIM وأجهزة إعلام آلي. ويتحرى المحققون صلتها بملفات أخرى."
+    }
+  },
+  {
+    "id": 4,
+    "daysAgo": 0,
+    "type": "article",
+    "featured": false,
+    "fr": {
+      "category": "Faits divers",
+      "title": "Incendie dans un local commercial : aucune victime signalée",
+      "summary": "Les pompiers ont maîtrisé un départ de feu dans un entrepôt de la zone industrielle. Une enquête a été ouverte pour déterminer les causes."
+    },
+    "ar": {
+      "category": "حوادث",
+      "title": "حريق في محل تجاري: لا ضحايا",
+      "summary": "تمكن رجال الإطفاء من السيطرة على حريق اندلع في مستودع بالمنطقة الصناعية، وفُتح تحقيق لتحديد أسبابه."
+    }
+  },
+  {
+    "id": 5,
+    "daysAgo": 0,
+    "type": "post",
+    "featured": false,
+    "fr": {
+      "category": "Prévention",
+      "title": "Arnaques bancaires par téléphone : les bons réflexes",
+      "summary": "Ne communiquez jamais un code reçu par SMS à un interlocuteur qui prétend appeler de votre banque. Raccrochez et rappelez le numéro officiel."
+    },
+    "ar": {
+      "category": "وقاية",
+      "title": "احتيال المصارف عبر الهاتف: التصرف الصحيح",
+      "summary": "لا تُفصح أبداً عن رمز يصلك برسالة نصية لأي شخص يدّعي الاتصال من البنك. أغلق الخط واتصل بالرقم الرسمي للمصرف."
+    }
+  },
+  {
+    "id": 6,
+    "daysAgo": 1,
+    "type": "article",
+    "featured": false,
+    "fr": {
+      "category": "Justice",
+      "title": "Contrefaçon : procès d'un réseau de pièces automobiles",
+      "summary": "Les audiences se poursuivent devant le tribunal correctionnel. Les prévenus nient toute implication dans la distribution de produits contrefaits."
+    },
+    "ar": {
+      "category": "العدالة",
+      "title": "تزييف: محاكمة شبكة لقطع غيار السيارات",
+      "summary": "تتواصل الجلسات أمام المحكمة الجنحية، والمتهمون ينفون أي صلة بتوزيع منتجات مقلدة."
+    }
+  },
+  {
+    "id": 7,
+    "daysAgo": 2,
+    "type": "video",
+    "featured": false,
+    "fr": {
+      "category": "Sécurité",
+      "title": "Vol à main armée dans une bijouterie : reconstitution des faits",
+      "summary": "Les enquêteurs ont reconstitué la scène pour vérifier les témoignages. Aucun blessé n'a été signalé."
+    },
+    "ar": {
+      "category": "الأمن",
+      "title": "سطو مسلح على محل مجوهرات: إعادة تمثيل الوقائع",
+      "summary": "أعاد المحققون تمثيل المشهد للتحقق من الشهادات، ولم يُسجَّل أي جريح."
+    }
+  },
+  {
+    "id": 8,
+    "daysAgo": 3,
+    "type": "article",
+    "featured": false,
+    "fr": {
+      "category": "Justice",
+      "title": "Détournement de fonds : le tribunal ordonne la saisie de biens",
+      "summary": "La décision vise des comptes et des véhicules liés à un ancien responsable d'association accusé d'avoir détourné des dons."
+    },
+    "ar": {
+      "category": "العدالة",
+      "title": "اختلاس أموال: المحكمة تأمر بحجز ممتلكات",
+      "summary": "يشمل القرار حسابات ومركبات مرتبطة بمسؤول سابق في جمعية متهم باختلاس تبرعات."
+    }
+  },
+  {
+    "id": 9,
+    "daysAgo": 4,
+    "type": "post",
+    "featured": false,
+    "fr": {
+      "category": "Alerte",
+      "title": "Alerte : faux agents d'entretien signalés dans plusieurs immeubles",
+      "summary": "Des personnes se présentant comme agents d'entretien ont demandé à entrer dans des appartements. Ne laissez jamais entrer quelqu'un sans vérifier son identité auprès du syndic."
+    },
+    "ar": {
+      "category": "تنبيه",
+      "title": "تنبيه: أشخاص يدّعون أنهم عمال صيانة في عدة عمارات",
+      "summary": "أفاد سكان بأن أشخاصاً يدّعون أنهم عمال صيانة طلبوا دخول الشقق. لا تفتح الباب دون التحقق من الهوية لدى الجهة المسؤولة عن العمارة."
+    }
+  },
+  {
+    "id": 10,
+    "daysAgo": 5,
+    "type": "article",
+    "featured": false,
+    "fr": {
+      "category": "Circulation",
+      "title": "Conduite dangereuse : retrait de permis et amende pour un conducteur",
+      "summary": "Le tribunal a prononcé une suspension du permis de conduire après des excès de vitesse répétés signalés sur la rocade."
+    },
+    "ar": {
+      "category": "المرور",
+      "title": "قيادة متهورة: سحب رخصة وغرامة لسائق",
+      "summary": "قضت المحكمة بتعليق رخصة القيادة بعد تكرار تجاوز السرعة المسموحة على الطريق الدائري."
+    }
+  },
+  {
+    "id": 11,
+    "daysAgo": 6,
+    "type": "video",
+    "featured": false,
+    "fr": {
+      "category": "Trafic",
+      "title": "Port d'Oran : saisie de marchandises de contrebande",
+      "summary": "Les services des douanes et de sécurité ont saisi plusieurs cartons de produits non déclarés. Les vérifications se poursuivent."
+    },
+    "ar": {
+      "category": "تهريب",
+      "title": "ميناء وهران: حجز بضائع مهربة",
+      "summary": "صادرت مصالح الجمارك والأمن عدة صناديق من منتجات غير مصرح بها، والتحقيق متواصل."
+    }
+  },
+  {
+    "id": 12,
+    "daysAgo": 8,
+    "type": "article",
+    "featured": false,
+    "fr": {
+      "category": "Vol",
+      "title": "Chantier : vol de câbles électriques, une plainte déposée",
+      "summary": "Le responsable d'un chantier a constaté la disparition de plusieurs dizaines de mètres de câble. Une enquête est ouverte."
+    },
+    "ar": {
+      "category": "سرقة",
+      "title": "ورشة بناء: سرقة كابلات كهربائية وتقديم شكوى",
+      "summary": "لاحظ مسؤول ورشة اختفاء عدة عشرات من الأمتار من الكابلات الكهربائية، وفُتح تحقيق في الواقعة."
+    }
+  },
+  {
+    "id": 13,
+    "daysAgo": 10,
+    "type": "post",
+    "featured": false,
+    "fr": {
+      "category": "Arnaque",
+      "title": "Fausse location : un appartement annoncé en ligne n'existait pas",
+      "summary": "Des candidats locataires ont versé un acompte avant de découvrir que l'annonce était fictive. Vérifiez toujours le bien avant tout paiement."
+    },
+    "ar": {
+      "category": "احتيال",
+      "title": "إيجار وهمي: شقة معلنة عبر الإنترنت لا وجود لها",
+      "summary": "دفع بعض المرشحين عربوناً قبل أن يكتشفوا أن الإعلان مزيف. تحقّقوا من العقار دائماً قبل أي دفع."
+    }
+  },
+  {
+    "id": 14,
+    "daysAgo": 13,
+    "type": "article",
+    "featured": false,
+    "fr": {
+      "category": "Justice",
+      "title": "Cour d'appel : confirmation d'une peine pour vol avec effraction",
+      "summary": "La juridiction a confirmé la peine prononcée en première instance contre un homme reconnu coupable d'un cambriolage dans un immeuble du centre-ville."
+    },
+    "ar": {
+      "category": "العدالة",
+      "title": "محكمة الاستئناف: تأييد عقوبة في قضية سرقة بالكسر",
+      "summary": "أيّدت المحكمة العقوبة الصادرة في الدرجة الأولى بحق رجل أُدين بسرقة شقة في عمارة بوسط المدينة."
+    }
+  },
+  {
+    "id": 15,
+    "daysAgo": 17,
+    "type": "article",
+    "featured": false,
+    "fr": {
+      "category": "Prévention",
+      "title": "Sensibilisation : campagne contre les vols de téléphones",
+      "summary": "Les associations de quartier distribuent des conseils pour mieux protéger son téléphone dans les transports et sur les marchés."
+    },
+    "ar": {
+      "category": "وقاية",
+      "title": "حملة توعية ضد سرقة الهواتف",
+      "summary": "توزّع جمعيات الأحياء نصائح لحماية الهاتف في وسائل النقل والأسواق."
+    }
+  },
+  {
+    "id": 16,
+    "daysAgo": 22,
+    "type": "post",
+    "featured": false,
+    "fr": {
+      "category": "Justice",
+      "title": "Faux billets : retour sur un procès très suivi",
+      "summary": "Le jugement rendu le mois dernier a condamné deux prévenus pour écoulement de billets contrefaits."
+    },
+    "ar": {
+      "category": "العدالة",
+      "title": "أوراق نقدية مزيفة: العودة إلى محاكمة متابَعة",
+      "summary": "أدانت المحكمة الشهر الماضي متهمين اثنين بترويج أوراق نقدية مزيفة."
+    }
+  },
+  {
+    "id": 17,
+    "daysAgo": 27,
+    "type": "video",
+    "featured": false,
+    "fr": {
+      "category": "Circulation",
+      "title": "Bilan mensuel : contrôles routiers renforcés sur les axes principaux",
+      "summary": "Les contrôles ont porté sur les permis, l'assurance et les excès de vitesse. Plusieurs véhicules ont été immobilisés."
+    },
+    "ar": {
+      "category": "المرور",
+      "title": "حصيلة شهرية: تعزيز المراقبة على الطرق الرئيسية",
+      "summary": "شملت المراقبة الرخص والتأمين والسرعة المفرطة، وجرى إيقاف عدة مركبات."
+    }
+  },
+  {
+    "id": 18,
+    "daysAgo": 0,
+    "type": "article",
+    "featured": true,
+    "image": "bank-robbery-foiled-annaba.jpg",
+    "fr": {
+      "category": "Sécurité",
+      "title": "Tentative de braquage déjouée devant une agence bancaire à Annaba",
+      "summary": "Une patrouille a interpellé trois suspects après une tentative de vol visant un distributeur. Les enquêteurs vérifient si le groupe a agi dans d'autres affaires."
+    },
+    "ar": {
+      "category": "الأمن",
+      "title": "إحباط محاولة سطو على وكالة بنكية في عنابة",
+      "summary": "أوقفت دورية ثلاثة مشتبه بهم بعد محاولة سرقة أمام أحد أجهزة الصرف. ويتحرى المحققون احتمال تورطهم في قضايا أخرى."
+    }
+  },
+  {
+    "id": 19,
+    "daysAgo": 0,
+    "type": "article",
+    "featured": false,
+    "image": "migrants-arrested-oran-port.jpg",
+    "fr": {
+      "category": "Frontières",
+      "title": "Port d'Oran : vingt personnes en situation irrégulière interpellées pendant une fuite",
+      "summary": "Les services de sécurité ont rattrapé le groupe près des quais. Les personnes ont été remises aux autorités compétentes pour vérifier leur situation."
+    },
+    "ar": {
+      "category": "الحدود",
+      "title": "ميناء وهران: توقيف عشرين شخصاً في وضعية غير قانونية أثناء محاولة فرار",
+      "summary": "تمكنت مصالح الأمن من اعتراض المجموعة قرب الأرصفة، وأُحيل أفرادها إلى الجهات المختصة للتحقق من وضعيتهم."
+    }
+  },
+  {
+    "id": 20,
+    "daysAgo": 1,
+    "type": "article",
+    "featured": false,
+    "image": "cross-border-gang-busted.jpg",
+    "fr": {
+      "category": "Criminalité organisée",
+      "title": "Réseau transfrontalier démantelé : 4 000 euros et des téléphones volés saisis",
+      "summary": "L'opération a permis de saisir des substances psychotropes et des téléphones utilisés pour écouler des appareils volés. L'enquête se poursuit."
+    },
+    "ar": {
+      "category": "الجريمة المنظمة",
+      "title": "تفكيك شبكة إجرامية عابرة للحدود وحجز 4000 أورو وهواتف مسروقة",
+      "summary": "شملت العملية حجز مؤثرات عقلية وأجهزة هواتف استُعملت في بيع أجهزة مسروقة. والتحقيق متواصل."
+    }
+  },
+  {
+    "id": 21,
+    "daysAgo": 2,
+    "type": "article",
+    "featured": false,
+    "image": "artisans-zellige-workshop.jpg",
+    "fr": {
+      "category": "Artisanat",
+      "title": "Dans un atelier du centre-ville, les artisans du zellige perpétuent un savoir-faire ancien",
+      "summary": "Découpe à la main, assemblage des tesselles et motifs géométriques : des ateliers de quartier fabriquent encore des carreaux pour façades et fontaines."
+    },
+    "ar": {
+      "category": "الحرف",
+      "title": "في ورشة بوسط المدينة، صناع الزليج يحافظون على حرفة قديمة",
+      "summary": "قطع يدوي وتركيب للقطع الصغيرة ونقوش هندسية: ورشات الحي ما زالت تصنع البلاط للواجهات والنوافير."
+    }
+  },
+  {
+    "id": 22,
+    "daysAgo": 4,
+    "type": "article",
+    "featured": false,
+    "image": "court-hearing-postponed.jpg",
+    "fr": {
+      "category": "Justice",
+      "title": "Audience renvoyée dans un dossier de détournement de fonds publics",
+      "summary": "Le tribunal a reporté l'examen du dossier à la demande de la défense, qui doit produire de nouvelles pièces. Aucune date de verdict n'a été fixée."
+    },
+    "ar": {
+      "category": "العدالة",
+      "title": "تأجيل جلسة في ملف اختلاس أموال عمومية",
+      "summary": "أجّلت المحكمة النظر في الملف بطلب من الدفاع الذي سيقدم وثائق جديدة. ولم يُحدَّد موعد للحكم بعد."
+    }
+  }
 ]

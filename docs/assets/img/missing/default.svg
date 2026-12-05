@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Image par défaut">
+<rect width="800" height="450" fill="#141418"/>
+<rect width="800" height="10" fill="#D90429"/>
+<rect x="250" y="120" width="300" height="200" rx="10" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+<circle cx="400" cy="220" r="46" fill="none" stroke="#D90429" stroke-width="12"/>
+</svg>

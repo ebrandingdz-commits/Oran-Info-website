@@ -1,0 +1,45 @@
+{
+  "news": [
+    "artisans-zellige-workshop.jpg",
+    "bank-robbery-foiled-annaba.jpg",
+    "court-hearing-postponed.jpg",
+    "cross-border-gang-busted.jpg",
+    "default.svg",
+    "migrants-arrested-oran-port.jpg",
+    "news-1.svg",
+    "news-10.svg",
+    "news-11.svg",
+    "news-12.svg",
+    "news-13.svg",
+    "news-14.svg",
+    "news-2.svg",
+    "news-3.svg",
+    "news-4.svg",
+    "news-5.svg",
+    "news-6.svg",
+    "news-7.svg",
+    "news-8.svg",
+    "news-9.svg"
+  ],
+  "wanted": [
+    "default.svg",
+    "portrait-1.svg",
+    "portrait-2.svg",
+    "portrait-3.svg",
+    "portrait-4.svg",
+    "silhouette-1.svg",
+    "silhouette-2.svg"
+  ],
+  "missing": [
+    "default.svg",
+    "portrait-1.svg",
+    "portrait-2.svg",
+    "portrait-3.svg",
+    "portrait-4.svg",
+    "silhouette-1.svg",
+    "silhouette-2.svg"
+  ],
+  "solidarite": [
+    "default.svg"
+  ]
+}

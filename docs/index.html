@@ -16,11 +16,14 @@
 	<script src="assets/js/app.js" defer></script>
 </head>
 <body>
-<header class="site-header">
+<header class="site-header" data-site-header>
 	<a class="brand" href="index.html"><span class="brand__mark" aria-hidden="true"></span><span data-i18n="brand">Oran Info</span></a>
 	<nav class="nav" aria-label="Navigation principale" data-i18n-aria="mainNav">
 		<a href="index.html" data-i18n="navHome" aria-current="page">Accueil</a>
-		<a href="contact.html" data-i18n="navTip">Proposer une info</a>
+		<a href="disparus.html" data-i18n="navDisparus">Disparus</a>
+		<a href="recherches.html" data-i18n="navRecherches">Recherchés</a>
+		<a href="solidarite.html" data-i18n="navSolidarite">Solidarité</a>
+		<a href="contact.html" data-i18n="navTip">Signaler</a>
 	</nav>
 	<div class="lang" role="group" aria-label="Langue" data-i18n-aria="langGroup">
 		<button type="button" lang="fr" data-lang="fr" aria-pressed="true">FR</button>
@@ -48,22 +51,26 @@
 
 	<div class="split">
 		<section class="feed" aria-labelledby="feed-title">
-			<h2 class="section-title" id="feed-title" data-i18n="today">Aujourd'hui</h2>
+			<div class="pane-head">
+				<h2 class="section-title" id="feed-title" data-i18n="today">Aujourd'hui</h2>
+			</div>
 			<div class="feed__list" data-feed></div>
 		</section>
 		<aside class="side" aria-labelledby="side-title">
-			<h2 class="section-title" id="side-title" data-i18n="sideTitle">Semaine &amp; mois</h2>
-			<div class="pills" role="group" aria-label="Période" data-i18n-aria="periodGroup">
-				<button type="button" data-period="all" aria-pressed="true" data-i18n="all">Tout</button>
-				<button type="button" data-period="week" aria-pressed="false" data-i18n="week">Semaine</button>
-				<button type="button" data-period="month" aria-pressed="false" data-i18n="month">Mois</button>
+			<div class="pane-head">
+				<h2 class="section-title" id="side-title" data-i18n="sideTitle">Semaine &amp; mois</h2>
+				<div class="pills" role="group" aria-label="Période" data-i18n-aria="periodGroup">
+					<button type="button" data-period="all" aria-pressed="true" data-i18n="all">Tout</button>
+					<button type="button" data-period="week" aria-pressed="false" data-i18n="week">Semaine</button>
+					<button type="button" data-period="month" aria-pressed="false" data-i18n="month">Mois</button>
+				</div>
 			</div>
 			<ul class="side__list" data-side></ul>
 		</aside>
 	</div>
 </main>
 <footer class="site-footer">
-	<span>&copy; <span data-year></span> <span data-i18n="brand">Oran Info</span></span>
+	<span data-i18n="fictionNotice">Contenu fictif à titre d'exemple : aucun de ces faits n'est réel.</span>
 	<span><span data-i18n="credit">Réalisation</span> <a href="https://freelance.ebraind.com/portfolio/benfettouma-wail-abderrahmane/" target="_blank" rel="noopener noreferrer"><bdi>dxtr_dev / ebraind</bdi></a></span>
 </footer>
 </body>
